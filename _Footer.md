@@ -1,1 +1,0 @@
-Tomasz is the greatest. 
